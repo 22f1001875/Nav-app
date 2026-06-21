@@ -1,0 +1,639 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:2:1-30:12
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:2:1-30:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/bf36f10ace942a241f8c22c7f5263bf2/transformed/jetified-hilt-navigation-compose-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4e3a42c1b88def3b59c8a69676eaea53/transformed/jetified-hilt-lifecycle-viewmodel-compose-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/fbe9d32fb167a839a3c7b177678a9378/transformed/jetified-hilt-lifecycle-viewmodel-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.59.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b48b4e213fb7a4ec336531a655eade6b/transformed/jetified-hilt-android-2.59.2/AndroidManifest.xml:16:1-19:12
+MERGED from [com.airbnb.android:lottie-compose:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/45bdce68bf5ac37b2e79cee2ae34ff04/transformed/jetified-lottie-compose-6.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/027615a7d3dd281e5343e883e06687fe/transformed/jetified-navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a164eeaadff62add8f3886d73192b169/transformed/jetified-navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/24f1fcbc38674c9570e39e5b29523114/transformed/jetified-navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/41aff2b8d4b00bf3cac3af6e619023b6/transformed/jetified-animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f5911c5ed6b9515dd3665121dba23cad/transformed/jetified-material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/ae1ce70634bebca1cd1c8b652ba3208e/transformed/jetified-animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/297b2c920222b0ba720828ecc837ca33/transformed/jetified-foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/84686d189f7a13306fa5a4fb504bd38d/transformed/jetified-foundation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d1ca284d4d525a32b3a7c44ce6d52ee6/transformed/jetified-ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/810eb144eccd101b76d9026c50ba39d7/transformed/jetified-ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/518d067d4f8cdce856f4686e9464d8ba/transformed/jetified-ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5697911c539c30d21f129249226b805d/transformed/jetified-ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/77c8a8a069ff6d7ae6c629823844de7e/transformed/jetified-ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/84b0080ce18e9cd0c4cd301a7023e4b7/transformed/jetified-ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8ded947b84d8009cce2dadfdb419adda/transformed/jetified-ui-graphics/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/197ca8f3dda1a393647323c0dc80994e/transformed/jetified-material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e7fda87fd5297ff2da933635fe19f5e3/transformed/jetified-navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8956c62813d780d71ef6b141432fc957/transformed/jetified-navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-video:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/343d19555e15ce11d2fe9d8072fad798/transformed/jetified-camera-video-1.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2-pipe:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/edd62475b625e9eb80ef3ddae0693e06/transformed/jetified-camera-camera2-pipe-1.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-view:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2212a90db7632db120c9d2d23d64d43e/transformed/jetified-camera-view-1.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4ea48f09b62d0e1272ee54aad5392bea/transformed/jetified-camera-lifecycle-1.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:17:1-36:12
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:2:1-20:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2e737404c8016f5ad197c940861b839c/transformed/jetified-play-services-location-21.3.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/75947641941821134f882f7ceaa9ce44/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/79e737abdae49a7347d0e2cb7095e1e2/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/60443955f6f435a6d01c5306648f1ce7/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/77ffd13c54e12b12ce3f2f1ebaf7887d/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.8.9] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c5d66b9211db4b4dc8cc3b314ca7b33f/transformed/fragment-1.8.9/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/432f824a3c000343010e52eebb1bcf4b/transformed/jetified-viewfinder-core-1.5.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.6.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4f650014ef58ec4e556c00c3bde578f0/transformed/transition-1.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/1ef8ff9b3921b5d0a7ca74ee3cd3650b/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9f131a75751fbd12d52009ba7e3b6ef5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c102e3f52aa3d325d6e4e45af8306ccc/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f1f351731f4e083b87c9f4d48aa567ec/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/1ce3314ec925fbba2be998bc80f465d9/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window-core-android:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/219ae553e178cb9ca3e6b5a5d6cbbdd0/transformed/jetified-window-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b21ad750ed4282d71c2f7f14e1ea2355/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/492a821d41e83ed48b8b196330d4812e/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/280018a844c9049e078d9df6c28e7afc/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3d1443d2944029e4f4ee496b03f8a54c/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7a34d4568c8ebd869e25215922fb262c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e693a0bb66a27a1ad7411a1f67a0bb64/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8f098092f2e77213f7048d28e738deed/transformed/jetified-runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/fc710c0275d93f6d19298ee494df413a/transformed/jetified-runtime-retain/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/81c873d64541008a9896641e3b90467d/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/80e446aeaa230027df413cc2627ca631/transformed/jetified-lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2ec01536d1b29c864f372eb9343b74fd/transformed/jetified-lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/6db7409f6195735bafba9e093a1aeb45/transformed/jetified-activity-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d94489ecd842ab0d93b0f590a430a954/transformed/jetified-savedstate-ktx-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dcd2becc3014d7d5aa86094f06000cb9/transformed/jetified-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/cc68e98395981022646632c87387a036/transformed/jetified-savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a28179276d251c7268accf5b9d785c75/transformed/jetified-runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/34cc2aef18c5005dcc78417e47312afe/transformed/jetified-runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/35f7e5e7b5f78f1d5f4797905dead141/transformed/jetified-lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e9a016346c766a969e55a44492743704/transformed/jetified-lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/41233f30a230556bb09a8491f7d736e3/transformed/jetified-lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b0e13916666d7862041d6e0bde0bbc6e/transformed/jetified-lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/6ad2de82611d06b07532e3afbcafb6c8/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/90cb3f9a4db03a776f030990c8a446c1/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/39e86aaaeedafffc0ca59a61deb62068/transformed/jetified-lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/19587bdd7199163a922ad908b4aa28f2/transformed/jetified-lifecycle-viewmodel-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7e41679a740014d4658fb8ff45c3658a/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/55e26d927da9812e86ab21679feba4b5/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/47f8868976131d0fc8bbf92d92532403/transformed/jetified-ui/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.activity:activity:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5fd8c52c8febd20a428b8d854b9304f7/transformed/jetified-activity-1.13.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/473aa4b41c30d927602bef5fb01d566b/transformed/jetified-activity-compose-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [org.maplibre.gl:maplibre-android-gestures:0.0.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/76f49804af1a771a3953aecc61412b16/transformed/jetified-maplibre-android-gestures-0.0.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a372377f8145670fcfe093c2ae1a9bfa/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/93ce54569b0bcd2780962a08bca6bf6b/transformed/jetified-core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/533c1c6d92c7da76a8d94f6d213d9a09/transformed/jetified-room-ktx-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [com.jakewharton.timber:timber:5.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d059017a8e222f4108e7926da38b831/transformed/jetified-timber-5.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.core:core-backported-fixes:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/68c89fee35ecb6e6b05d073fbf01b306/transformed/jetified-core-backported-fixes-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/734883750c0deab3f8435dd8aaa11b99/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-muxer:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/05bf6de88e4bd9aaf893591ca0e56d5b/transformed/jetified-media3-muxer-1.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/aaff8ddc144be909f9731bd9917214a6/transformed/jetified-media3-container-1.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4eb7652375d18400e7e42e281032a990/transformed/jetified-media3-common-1.9.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2c93af0241a0657e11a1854c431f7f13/transformed/jetified-annotation-experimental-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/62e98ab378ca262836bc97310b5949e2/transformed/jetified-tracing-ktx-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-android:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d73eca7a9a2a9f20360b17bb20938f7/transformed/jetified-tracing/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b30283937393939277606f66f840357e/transformed/jetified-featurecombinationquery-1.6.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f6ba9f9740fbbd2ffebbd25b71c88242/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/049306c4c02821c16581d948e9a48eba/transformed/exifinterface-1.4.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5b77d0f9997917653aff11a76dc36e85/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/364813556d0aacdeda1b4049110e5c01/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5b8a213277e93efbe66536bcae9f9fd4/transformed/jetified-sqlite-framework/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3c97ceac13c792bbfc210eb3c5ccf51c/transformed/jetified-sqlite/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5e03898323271f3f40e04f614383754f/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/500e77c06e252bcfb32d48e4bef223f4/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b202db6d39b79848a846fd772d3a52c3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/ad34da137afd49b3d9c2cc8e1cb080a3/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.59.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/751583eef3825a2384b728c4cdfb3145/transformed/jetified-dagger-lint-aar-2.59.2/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:4:5-67
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:14:5-67
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:14:5-67
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:5:5-79
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:18:5-79
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:18:5-79
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:5:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:6:5-81
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:17:5-81
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:17:5-81
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:6:22-78
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:7:5-108
+	android:maxSdkVersion
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:7:79-105
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:7:22-78
+uses-permission#android.permission.CAMERA
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:8:5-65
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:8:22-62
+application
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:10:5-28:19
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:10:5-28:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2e737404c8016f5ad197c940861b839c/transformed/jetified-play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2e737404c8016f5ad197c940861b839c/transformed/jetified-play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/75947641941821134f882f7ceaa9ce44/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/75947641941821134f882f7ceaa9ce44/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/79e737abdae49a7347d0e2cb7095e1e2/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/79e737abdae49a7347d0e2cb7095e1e2/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [com.jakewharton.timber:timber:5.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d059017a8e222f4108e7926da38b831/transformed/jetified-timber-5.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.jakewharton.timber:timber:5.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d059017a8e222f4108e7926da38b831/transformed/jetified-timber-5.0.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/364813556d0aacdeda1b4049110e5c01/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/364813556d0aacdeda1b4049110e5c01/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:15:9-41
+	android:roundIcon
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:14:9-54
+	android:icon
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:17:9-47
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:11:9-45
+activity#com.passports.presentation.MainActivity
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:19:9-27:20
+	android:exported
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:21:13-36
+	android:theme
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:22:13-51
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:20:13-54
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:25:17-77
+	android:name
+		ADDED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:25:27-74
+uses-sdk
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+MERGED from [androidx.hilt:hilt-navigation-compose:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/bf36f10ace942a241f8c22c7f5263bf2/transformed/jetified-hilt-navigation-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/bf36f10ace942a241f8c22c7f5263bf2/transformed/jetified-hilt-navigation-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4e3a42c1b88def3b59c8a69676eaea53/transformed/jetified-hilt-lifecycle-viewmodel-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel-compose:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4e3a42c1b88def3b59c8a69676eaea53/transformed/jetified-hilt-lifecycle-viewmodel-compose-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/fbe9d32fb167a839a3c7b177678a9378/transformed/jetified-hilt-lifecycle-viewmodel-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-lifecycle-viewmodel:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/fbe9d32fb167a839a3c7b177678a9378/transformed/jetified-hilt-lifecycle-viewmodel-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.59.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b48b4e213fb7a4ec336531a655eade6b/transformed/jetified-hilt-android-2.59.2/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.59.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b48b4e213fb7a4ec336531a655eade6b/transformed/jetified-hilt-android-2.59.2/AndroidManifest.xml:18:3-42
+MERGED from [com.airbnb.android:lottie-compose:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/45bdce68bf5ac37b2e79cee2ae34ff04/transformed/jetified-lottie-compose-6.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie-compose:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/45bdce68bf5ac37b2e79cee2ae34ff04/transformed/jetified-lottie-compose-6.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/027615a7d3dd281e5343e883e06687fe/transformed/jetified-navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/027615a7d3dd281e5343e883e06687fe/transformed/jetified-navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a164eeaadff62add8f3886d73192b169/transformed/jetified-navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a164eeaadff62add8f3886d73192b169/transformed/jetified-navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/24f1fcbc38674c9570e39e5b29523114/transformed/jetified-navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/24f1fcbc38674c9570e39e5b29523114/transformed/jetified-navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/41aff2b8d4b00bf3cac3af6e619023b6/transformed/jetified-animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/41aff2b8d4b00bf3cac3af6e619023b6/transformed/jetified-animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f5911c5ed6b9515dd3665121dba23cad/transformed/jetified-material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f5911c5ed6b9515dd3665121dba23cad/transformed/jetified-material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/ae1ce70634bebca1cd1c8b652ba3208e/transformed/jetified-animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/ae1ce70634bebca1cd1c8b652ba3208e/transformed/jetified-animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/297b2c920222b0ba720828ecc837ca33/transformed/jetified-foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/297b2c920222b0ba720828ecc837ca33/transformed/jetified-foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/84686d189f7a13306fa5a4fb504bd38d/transformed/jetified-foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/84686d189f7a13306fa5a4fb504bd38d/transformed/jetified-foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d1ca284d4d525a32b3a7c44ce6d52ee6/transformed/jetified-ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d1ca284d4d525a32b3a7c44ce6d52ee6/transformed/jetified-ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/810eb144eccd101b76d9026c50ba39d7/transformed/jetified-ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/810eb144eccd101b76d9026c50ba39d7/transformed/jetified-ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/518d067d4f8cdce856f4686e9464d8ba/transformed/jetified-ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/518d067d4f8cdce856f4686e9464d8ba/transformed/jetified-ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5697911c539c30d21f129249226b805d/transformed/jetified-ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5697911c539c30d21f129249226b805d/transformed/jetified-ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/77c8a8a069ff6d7ae6c629823844de7e/transformed/jetified-ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/77c8a8a069ff6d7ae6c629823844de7e/transformed/jetified-ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/84b0080ce18e9cd0c4cd301a7023e4b7/transformed/jetified-ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/84b0080ce18e9cd0c4cd301a7023e4b7/transformed/jetified-ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8ded947b84d8009cce2dadfdb419adda/transformed/jetified-ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8ded947b84d8009cce2dadfdb419adda/transformed/jetified-ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/197ca8f3dda1a393647323c0dc80994e/transformed/jetified-material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/197ca8f3dda1a393647323c0dc80994e/transformed/jetified-material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e7fda87fd5297ff2da933635fe19f5e3/transformed/jetified-navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e7fda87fd5297ff2da933635fe19f5e3/transformed/jetified-navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8956c62813d780d71ef6b141432fc957/transformed/jetified-navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8956c62813d780d71ef6b141432fc957/transformed/jetified-navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/343d19555e15ce11d2fe9d8072fad798/transformed/jetified-camera-video-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/343d19555e15ce11d2fe9d8072fad798/transformed/jetified-camera-video-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2-pipe:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/edd62475b625e9eb80ef3ddae0693e06/transformed/jetified-camera-camera2-pipe-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2-pipe:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/edd62475b625e9eb80ef3ddae0693e06/transformed/jetified-camera-camera2-pipe-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2212a90db7632db120c9d2d23d64d43e/transformed/jetified-camera-view-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2212a90db7632db120c9d2d23d64d43e/transformed/jetified-camera-view-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4ea48f09b62d0e1272ee54aad5392bea/transformed/jetified-camera-lifecycle-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4ea48f09b62d0e1272ee54aad5392bea/transformed/jetified-camera-lifecycle-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:21:5-44
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:5:5-44
+MERGED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2e737404c8016f5ad197c940861b839c/transformed/jetified-play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2e737404c8016f5ad197c940861b839c/transformed/jetified-play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/75947641941821134f882f7ceaa9ce44/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/75947641941821134f882f7ceaa9ce44/transformed/jetified-play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/79e737abdae49a7347d0e2cb7095e1e2/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/79e737abdae49a7347d0e2cb7095e1e2/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/60443955f6f435a6d01c5306648f1ce7/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/60443955f6f435a6d01c5306648f1ce7/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/77ffd13c54e12b12ce3f2f1ebaf7887d/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/77ffd13c54e12b12ce3f2f1ebaf7887d/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.8.9] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c5d66b9211db4b4dc8cc3b314ca7b33f/transformed/fragment-1.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.9] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c5d66b9211db4b4dc8cc3b314ca7b33f/transformed/fragment-1.8.9/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/432f824a3c000343010e52eebb1bcf4b/transformed/jetified-viewfinder-core-1.5.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/432f824a3c000343010e52eebb1bcf4b/transformed/jetified-viewfinder-core-1.5.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4f650014ef58ec4e556c00c3bde578f0/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4f650014ef58ec4e556c00c3bde578f0/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/1ef8ff9b3921b5d0a7ca74ee3cd3650b/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/1ef8ff9b3921b5d0a7ca74ee3cd3650b/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9f131a75751fbd12d52009ba7e3b6ef5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9f131a75751fbd12d52009ba7e3b6ef5/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c102e3f52aa3d325d6e4e45af8306ccc/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c102e3f52aa3d325d6e4e45af8306ccc/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f1f351731f4e083b87c9f4d48aa567ec/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f1f351731f4e083b87c9f4d48aa567ec/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/1ce3314ec925fbba2be998bc80f465d9/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/1ce3314ec925fbba2be998bc80f465d9/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window-core-android:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/219ae553e178cb9ca3e6b5a5d6cbbdd0/transformed/jetified-window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/219ae553e178cb9ca3e6b5a5d6cbbdd0/transformed/jetified-window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b21ad750ed4282d71c2f7f14e1ea2355/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b21ad750ed4282d71c2f7f14e1ea2355/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/492a821d41e83ed48b8b196330d4812e/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/492a821d41e83ed48b8b196330d4812e/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/280018a844c9049e078d9df6c28e7afc/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/280018a844c9049e078d9df6c28e7afc/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3d1443d2944029e4f4ee496b03f8a54c/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3d1443d2944029e4f4ee496b03f8a54c/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7a34d4568c8ebd869e25215922fb262c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7a34d4568c8ebd869e25215922fb262c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e693a0bb66a27a1ad7411a1f67a0bb64/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e693a0bb66a27a1ad7411a1f67a0bb64/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8f098092f2e77213f7048d28e738deed/transformed/jetified-runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8f098092f2e77213f7048d28e738deed/transformed/jetified-runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/fc710c0275d93f6d19298ee494df413a/transformed/jetified-runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/fc710c0275d93f6d19298ee494df413a/transformed/jetified-runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/81c873d64541008a9896641e3b90467d/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/81c873d64541008a9896641e3b90467d/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/80e446aeaa230027df413cc2627ca631/transformed/jetified-lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/80e446aeaa230027df413cc2627ca631/transformed/jetified-lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2ec01536d1b29c864f372eb9343b74fd/transformed/jetified-lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2ec01536d1b29c864f372eb9343b74fd/transformed/jetified-lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/6db7409f6195735bafba9e093a1aeb45/transformed/jetified-activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/6db7409f6195735bafba9e093a1aeb45/transformed/jetified-activity-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d94489ecd842ab0d93b0f590a430a954/transformed/jetified-savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d94489ecd842ab0d93b0f590a430a954/transformed/jetified-savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dcd2becc3014d7d5aa86094f06000cb9/transformed/jetified-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dcd2becc3014d7d5aa86094f06000cb9/transformed/jetified-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/cc68e98395981022646632c87387a036/transformed/jetified-savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/cc68e98395981022646632c87387a036/transformed/jetified-savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a28179276d251c7268accf5b9d785c75/transformed/jetified-runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a28179276d251c7268accf5b9d785c75/transformed/jetified-runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/34cc2aef18c5005dcc78417e47312afe/transformed/jetified-runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/34cc2aef18c5005dcc78417e47312afe/transformed/jetified-runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/35f7e5e7b5f78f1d5f4797905dead141/transformed/jetified-lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/35f7e5e7b5f78f1d5f4797905dead141/transformed/jetified-lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e9a016346c766a969e55a44492743704/transformed/jetified-lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e9a016346c766a969e55a44492743704/transformed/jetified-lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/41233f30a230556bb09a8491f7d736e3/transformed/jetified-lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/41233f30a230556bb09a8491f7d736e3/transformed/jetified-lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b0e13916666d7862041d6e0bde0bbc6e/transformed/jetified-lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b0e13916666d7862041d6e0bde0bbc6e/transformed/jetified-lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/6ad2de82611d06b07532e3afbcafb6c8/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/6ad2de82611d06b07532e3afbcafb6c8/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/90cb3f9a4db03a776f030990c8a446c1/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/90cb3f9a4db03a776f030990c8a446c1/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/39e86aaaeedafffc0ca59a61deb62068/transformed/jetified-lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/39e86aaaeedafffc0ca59a61deb62068/transformed/jetified-lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/19587bdd7199163a922ad908b4aa28f2/transformed/jetified-lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/19587bdd7199163a922ad908b4aa28f2/transformed/jetified-lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7e41679a740014d4658fb8ff45c3658a/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7e41679a740014d4658fb8ff45c3658a/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/55e26d927da9812e86ab21679feba4b5/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/55e26d927da9812e86ab21679feba4b5/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/47f8868976131d0fc8bbf92d92532403/transformed/jetified-ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/47f8868976131d0fc8bbf92d92532403/transformed/jetified-ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5fd8c52c8febd20a428b8d854b9304f7/transformed/jetified-activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5fd8c52c8febd20a428b8d854b9304f7/transformed/jetified-activity-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/473aa4b41c30d927602bef5fb01d566b/transformed/jetified-activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/473aa4b41c30d927602bef5fb01d566b/transformed/jetified-activity-compose-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [org.maplibre.gl:maplibre-android-gestures:0.0.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/76f49804af1a771a3953aecc61412b16/transformed/jetified-maplibre-android-gestures-0.0.4/AndroidManifest.xml:5:5-44
+MERGED from [org.maplibre.gl:maplibre-android-gestures:0.0.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/76f49804af1a771a3953aecc61412b16/transformed/jetified-maplibre-android-gestures-0.0.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a372377f8145670fcfe093c2ae1a9bfa/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/a372377f8145670fcfe093c2ae1a9bfa/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/93ce54569b0bcd2780962a08bca6bf6b/transformed/jetified-core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/93ce54569b0bcd2780962a08bca6bf6b/transformed/jetified-core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/533c1c6d92c7da76a8d94f6d213d9a09/transformed/jetified-room-ktx-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/533c1c6d92c7da76a8d94f6d213d9a09/transformed/jetified-room-ktx-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [com.jakewharton.timber:timber:5.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d059017a8e222f4108e7926da38b831/transformed/jetified-timber-5.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.jakewharton.timber:timber:5.0.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d059017a8e222f4108e7926da38b831/transformed/jetified-timber-5.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-backported-fixes:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/68c89fee35ecb6e6b05d073fbf01b306/transformed/jetified-core-backported-fixes-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-backported-fixes:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/68c89fee35ecb6e6b05d073fbf01b306/transformed/jetified-core-backported-fixes-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/734883750c0deab3f8435dd8aaa11b99/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/734883750c0deab3f8435dd8aaa11b99/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-muxer:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/05bf6de88e4bd9aaf893591ca0e56d5b/transformed/jetified-media3-muxer-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-muxer:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/05bf6de88e4bd9aaf893591ca0e56d5b/transformed/jetified-media3-muxer-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/aaff8ddc144be909f9731bd9917214a6/transformed/jetified-media3-container-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/aaff8ddc144be909f9731bd9917214a6/transformed/jetified-media3-container-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4eb7652375d18400e7e42e281032a990/transformed/jetified-media3-common-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4eb7652375d18400e7e42e281032a990/transformed/jetified-media3-common-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2c93af0241a0657e11a1854c431f7f13/transformed/jetified-annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/2c93af0241a0657e11a1854c431f7f13/transformed/jetified-annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/62e98ab378ca262836bc97310b5949e2/transformed/jetified-tracing-ktx-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/62e98ab378ca262836bc97310b5949e2/transformed/jetified-tracing-ktx-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d73eca7a9a2a9f20360b17bb20938f7/transformed/jetified-tracing/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:1.3.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/8d73eca7a9a2a9f20360b17bb20938f7/transformed/jetified-tracing/AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b30283937393939277606f66f840357e/transformed/jetified-featurecombinationquery-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b30283937393939277606f66f840357e/transformed/jetified-featurecombinationquery-1.6.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f6ba9f9740fbbd2ffebbd25b71c88242/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/f6ba9f9740fbbd2ffebbd25b71c88242/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/049306c4c02821c16581d948e9a48eba/transformed/exifinterface-1.4.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/049306c4c02821c16581d948e9a48eba/transformed/exifinterface-1.4.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5b77d0f9997917653aff11a76dc36e85/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5b77d0f9997917653aff11a76dc36e85/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/364813556d0aacdeda1b4049110e5c01/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/364813556d0aacdeda1b4049110e5c01/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5b8a213277e93efbe66536bcae9f9fd4/transformed/jetified-sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5b8a213277e93efbe66536bcae9f9fd4/transformed/jetified-sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3c97ceac13c792bbfc210eb3c5ccf51c/transformed/jetified-sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3c97ceac13c792bbfc210eb3c5ccf51c/transformed/jetified-sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5e03898323271f3f40e04f614383754f/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5e03898323271f3f40e04f614383754f/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/500e77c06e252bcfb32d48e4bef223f4/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/500e77c06e252bcfb32d48e4bef223f4/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b202db6d39b79848a846fd772d3a52c3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/b202db6d39b79848a846fd772d3a52c3/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/ad34da137afd49b3d9c2cc8e1cb080a3/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/ad34da137afd49b3d9c2cc8e1cb080a3/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.59.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/751583eef3825a2384b728c4cdfb3145/transformed/jetified-dagger-lint-aar-2.59.2/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.59.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/751583eef3825a2384b728c4cdfb3145/transformed/jetified-dagger-lint-aar-2.59.2/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/100ac22f97a671bd11789051aa837f6b/transformed/jetified-ui-tooling/AndroidManifest.xml:24:13-71
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/5218e53105afe9567206f4af430b3181/transformed/jetified-camera-core-1.6.1/AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.6.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/7748a9ddc7159f88d18db61d5f13fd73/transformed/jetified-camera-camera2-1.6.1/AndroidManifest.xml:31:17-103
+uses-feature#android.hardware.vulkan.version
+ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:7:5-10:38
+	android:version
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:10:9-35
+	android:required
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:9:9-32
+	android:name
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:8:9-55
+uses-feature#android.hardware.wifi
+ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:11:5-13:36
+	android:required
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:13:9-33
+	android:name
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:12:9-45
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:15:5-79
+MERGED from [androidx.media3:media3-common:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4eb7652375d18400e7e42e281032a990/transformed/jetified-media3-common-1.9.0/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.9.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/4eb7652375d18400e7e42e281032a990/transformed/jetified-media3-common-1.9.0/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:15:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:16:5-76
+	android:name
+		ADDED from [org.maplibre.gl:android-sdk:13.2.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/0d23bf14fcfae9169b4b021274d20977/transformed/jetified-android-sdk-13.2.0/AndroidManifest.xml:16:22-73
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/dd67eb7e6facf848b77e4c574621d61b/transformed/jetified-play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/e0d470d88582778761b4820a44f5feab/transformed/jetified-play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/736e5aca39df4fb55949f33385b5f393/transformed/jetified-window-1.5.0/AndroidManifest.xml:27:13-51
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/058bbb4306f93066f5e8260254c330ad/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/3eb07133e2450239584e079f386aba83/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#com.passports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+uses-permission#com.passports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/c80eeedcb601e6685e270da451a00512/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9d2cf0a5eae47cefe0b8908010e74269/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.11.2] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/372c26a2d3d65292f9eccaa37bfd8e65/transformed/jetified-ui-test-manifest-1.11.2/AndroidManifest.xml:24:13-63
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.4] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/9e98b4c149720828ec5ce8e1b1dd26ba/transformed/jetified-room-runtime/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/gorge-thaliath/.gradle/caches/9.4.1/transforms/d37af24cebfed2bba9281443bfff65d4/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

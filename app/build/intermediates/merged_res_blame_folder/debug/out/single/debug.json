@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/home/gorge-thaliath/.gradle/daemon/8.13/com.passports.app-merged_res-69:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/home/gorge-thaliath/.gradle/daemon/8.13/com.passports.app-main-71:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/gorge-thaliath/.gradle/daemon/8.13/com.passports.app-merged_res-69:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/home/gorge-thaliath/.gradle/daemon/8.13/com.passports.app-main-71:/mipmap-mdpi/ic_launcher.png"
+    }
+]

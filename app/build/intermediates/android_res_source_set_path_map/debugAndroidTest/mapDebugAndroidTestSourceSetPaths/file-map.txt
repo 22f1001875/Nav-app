@@ -1,0 +1,5 @@
+com.passports.test.app-updated_navigation_xml-0 /home/gorge-thaliath/Desktop/Nav_Game/app/build/generated/updated_navigation_xml/debugAndroidTest
+com.passports.test.app-packageDebugAndroidTestResources-1 /home/gorge-thaliath/Desktop/Nav_Game/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/merged.dir
+com.passports.test.app-packageDebugAndroidTestResources-2 /home/gorge-thaliath/Desktop/Nav_Game/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/stripped.dir
+com.passports.test.app-debugAndroidTest-3 /home/gorge-thaliath/Desktop/Nav_Game/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
+gradleHome-0 /home/gorge-thaliath/.gradle

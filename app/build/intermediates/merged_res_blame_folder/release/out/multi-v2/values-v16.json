@@ -1,0 +1,38 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.passports.app-mergeReleaseResources-63:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "/home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                },
+                {
+                    "source": "/home/gorge-thaliath/.gradle/caches/8.13/transforms/45db8485504aa823806717a55dccf258/transformed/appcompat-1.3.1/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "121",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "289"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,227 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.passports"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:4:5-67
+11-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:5:5-79
+12-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:6:5-81
+13-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.CAMERA" />
+14-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:7:5-65
+14-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:7:22-62
+15
+16    <!-- Include required permissions for Google Maps API to run. -->
+17    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+17-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:23:5-79
+17-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:23:22-76
+18
+19    <uses-feature
+19-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:26:5-28:35
+20        android:glEsVersion="0x00020000"
+20-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:27:9-41
+21        android:required="true" />
+21-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:28:9-32
+22
+23    <queries>
+23-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:30:5-34:15
+24
+25        <!-- Needs to be explicitly declared on Android R+ -->
+26        <package android:name="com.google.android.apps.maps" />
+26-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:33:9-64
+26-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:33:18-61
+27    </queries>
+28
+29    <permission
+29-->[androidx.core:core:1.10.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/AndroidManifest.xml:22:5-24:47
+30        android:name="com.passports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.10.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.10.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.passports.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.10.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.10.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:9:5-29:19
+36        android:name="com.passports.PassportsApplication"
+36-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:10:9-45
+37        android:allowBackup="true"
+37-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:11:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.10.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/dda687e25905f19f88bdadea11b3830f/transformed/core-1.10.1/AndroidManifest.xml:28:18-86
+39        android:debuggable="true"
+40        android:extractNativeLibs="false"
+41        android:label="@string/app_name"
+41-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:12:9-41
+42        android:supportsRtl="true"
+42-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:13:9-35
+43        android:theme="@style/Theme.Nav_Game" >
+43-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:14:9-46
+44        <meta-data
+44-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:16:9-18:49
+45            android:name="com.google.android.geo.API_KEY"
+45-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:17:13-58
+46            android:value="YOUR_API_KEY_HERE" />
+46-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:18:13-46
+47
+48        <activity
+48-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:20:9-28:20
+49            android:name="com.passports.presentation.MainActivity"
+49-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:21:13-54
+50            android:exported="true"
+50-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:22:13-36
+51            android:theme="@style/Theme.Nav_Game" >
+51-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:23:13-50
+52            <intent-filter>
+52-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:24:13-27:29
+53                <action android:name="android.intent.action.MAIN" />
+53-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:25:17-69
+53-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:25:25-66
+54
+55                <category android:name="android.intent.category.LAUNCHER" />
+55-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:26:17-77
+55-->/home/gorge-thaliath/Desktop/Nav_Game/app/src/main/AndroidManifest.xml:26:27-74
+56            </intent-filter>
+57        </activity>
+58        <!-- Needs to be explicitly declared on P+ -->
+59        <uses-library
+59-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:39:9-41:40
+60            android:name="org.apache.http.legacy"
+60-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:40:13-50
+61            android:required="false" />
+61-->[com.google.android.gms:play-services-maps:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/ab448d8a92296bd75f4afbbf7653507d/transformed/jetified-play-services-maps-18.1.0/AndroidManifest.xml:41:13-37
+62
+63        <activity
+63-->[com.google.android.gms:play-services-base:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/b93f23bdd4907ba6fd14d506a320b19e/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+64            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+64-->[com.google.android.gms:play-services-base:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/b93f23bdd4907ba6fd14d506a320b19e/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+65            android:exported="false"
+65-->[com.google.android.gms:play-services-base:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/b93f23bdd4907ba6fd14d506a320b19e/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+66            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+66-->[com.google.android.gms:play-services-base:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/b93f23bdd4907ba6fd14d506a320b19e/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+67
+68        <meta-data
+68-->[com.google.android.gms:play-services-basement:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/c7a33f3c8c871d6c7899612caf55d8aa/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+69            android:name="com.google.android.gms.version"
+69-->[com.google.android.gms:play-services-basement:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/c7a33f3c8c871d6c7899612caf55d8aa/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+70            android:value="@integer/google_play_services_version" />
+70-->[com.google.android.gms:play-services-basement:18.1.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/c7a33f3c8c871d6c7899612caf55d8aa/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+71
+72        <service
+72-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:24:9-33:19
+73            android:name="androidx.camera.core.impl.MetadataHolderService"
+73-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:25:13-75
+74            android:enabled="false"
+74-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:26:13-36
+75            android:exported="false" >
+75-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:30:13-32:89
+77                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+77-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:31:17-103
+78                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+78-->[androidx.camera:camera-camera2:1.2.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/5994b2de224710df211cd4ed5f31b41a/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml:32:17-86
+79        </service>
+80
+81        <provider
+81-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+82            android:name="androidx.startup.InitializationProvider"
+82-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+83            android:authorities="com.passports.androidx-startup"
+83-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+84            android:exported="false" >
+84-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+85            <meta-data
+85-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+86                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+86-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+87                android:value="androidx.startup" />
+87-->[androidx.emoji2:emoji2:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/2a2097c06f093a0c6d73ba4c91773878/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+88            <meta-data
+88-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/f66758a2664761d82a48a3e332bd0cba/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+89                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+89-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/f66758a2664761d82a48a3e332bd0cba/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+90                android:value="androidx.startup" />
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] /home/gorge-thaliath/.gradle/caches/8.13/transforms/f66758a2664761d82a48a3e332bd0cba/transformed/jetified-lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+91            <meta-data
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+92                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+93                android:value="androidx.startup" />
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+94        </provider>
+95
+96        <activity
+96-->[androidx.compose.ui:ui-test-manifest:1.4.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/817c058e2421583e4d0ba1f972d902d5/transformed/jetified-ui-test-manifest-1.4.3/AndroidManifest.xml:23:9-25:39
+97            android:name="androidx.activity.ComponentActivity"
+97-->[androidx.compose.ui:ui-test-manifest:1.4.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/817c058e2421583e4d0ba1f972d902d5/transformed/jetified-ui-test-manifest-1.4.3/AndroidManifest.xml:24:13-63
+98            android:exported="true" />
+98-->[androidx.compose.ui:ui-test-manifest:1.4.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/817c058e2421583e4d0ba1f972d902d5/transformed/jetified-ui-test-manifest-1.4.3/AndroidManifest.xml:25:13-36
+99        <activity
+99-->[androidx.compose.ui:ui-tooling:1.4.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/6fc8a821977b790a139bb50ae8b75aa0/transformed/jetified-ui-tooling-1.4.3/AndroidManifest.xml:23:9-25:39
+100            android:name="androidx.compose.ui.tooling.PreviewActivity"
+100-->[androidx.compose.ui:ui-tooling:1.4.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/6fc8a821977b790a139bb50ae8b75aa0/transformed/jetified-ui-tooling-1.4.3/AndroidManifest.xml:24:13-71
+101            android:exported="true" />
+101-->[androidx.compose.ui:ui-tooling:1.4.3] /home/gorge-thaliath/.gradle/caches/8.13/transforms/6fc8a821977b790a139bb50ae8b75aa0/transformed/jetified-ui-tooling-1.4.3/AndroidManifest.xml:25:13-36
+102
+103        <service
+103-->[androidx.room:room-runtime:2.5.2] /home/gorge-thaliath/.gradle/caches/8.13/transforms/0e49944fdb0a42cac3e7b1eb7e9f6d57/transformed/room-runtime-2.5.2/AndroidManifest.xml:24:9-28:63
+104            android:name="androidx.room.MultiInstanceInvalidationService"
+104-->[androidx.room:room-runtime:2.5.2] /home/gorge-thaliath/.gradle/caches/8.13/transforms/0e49944fdb0a42cac3e7b1eb7e9f6d57/transformed/room-runtime-2.5.2/AndroidManifest.xml:25:13-74
+105            android:directBootAware="true"
+105-->[androidx.room:room-runtime:2.5.2] /home/gorge-thaliath/.gradle/caches/8.13/transforms/0e49944fdb0a42cac3e7b1eb7e9f6d57/transformed/room-runtime-2.5.2/AndroidManifest.xml:26:13-43
+106            android:exported="false" />
+106-->[androidx.room:room-runtime:2.5.2] /home/gorge-thaliath/.gradle/caches/8.13/transforms/0e49944fdb0a42cac3e7b1eb7e9f6d57/transformed/room-runtime-2.5.2/AndroidManifest.xml:27:13-37
+107
+108        <receiver
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+109            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+110            android:directBootAware="false"
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+111            android:enabled="true"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+112            android:exported="true"
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+113            android:permission="android.permission.DUMP" >
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+115                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+116            </intent-filter>
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+118                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+119            </intent-filter>
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+121                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+122            </intent-filter>
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+124                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/gorge-thaliath/.gradle/caches/8.13/transforms/164031c09963df5f456fe8b39a4f5916/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+125            </intent-filter>
+126        </receiver>
+127    </application>
+128
+129</manifest>
